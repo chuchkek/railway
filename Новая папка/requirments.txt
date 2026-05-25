@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+g4f
+ddgs
+requests
+Pillow
+pyautogui
